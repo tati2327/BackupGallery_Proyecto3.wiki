@@ -1,4 +1,4 @@
-**Gladiators GBP**
+**Backup Gallery**
 
 * [Inicio](https://github.com/tati2327/BackupGallery_Proyecto3/wiki)
 * [Descripción del problema](https://github.com/tati2327/BackupGallery_Proyecto3/wiki/Descripci%C3%B3n-del-problema)
