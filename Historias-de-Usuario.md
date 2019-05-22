@@ -33,7 +33,7 @@
 
 ***
 
-> * Como usuario quiero ver en funcionamiento el algoritmo A* para que encuentre la mejor ruta del gladiador
+> * Como usuario quiero gestionar mis imágenes desde una aplicación para facilitarme la interacción con mis programas.
 
 ###  Historia de Usuario 7
 
@@ -169,7 +169,11 @@
 > 3. Los datos a almacenar son: ID, nombre de la imagen, autor, año de creación, tamaño y descripción
 * Historia de Usuario 5:
 > 1. Implementar una interfaz gráfica 
-> 2. Hacer clase flechas
+> 2. Crear función agregar metadata.
+> 3. Crear consultar metadata.
+> 4. Eliminar metadata.
+> 5. Modificar metadata.
+
 * Historia de Usuario 6:
 > 1. Implementar el algoritmo A*
 > 2. Hacer pruebas que determine que el algoritmo funciona correctamente
