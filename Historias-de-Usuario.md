@@ -1,33 +1,33 @@
 
 ### Historia de Usuario 1 
-
+                     
 ***
 
-> * Como usuario quiero imprimir una matriz de 10x10 para ver el movimiento del gladiador. 
+> * Como usuario quiero un sistema de almacenamiento de archivos para guardar mis imágenes. 
 
 ### Historia de Usuario 2
 
 ***
 
-> * Como usuario al iniciar el juego quiero ver una pantalla al inicio, durante y al final del juego para ver cuando empieza a correr el gladiador y todo su progreso hasta atravesar la matriz. 
+> * Como usuario quiero tener un sistema de seguridad para poder recuperar mis imágenes en caso de fallos.
 
 ### Historia de Usuario 3
 
 ***
 
-> * Como usuario quiero que por iteración se coloquen 3 obstáculos al azar en distintas posiciones de la matriz para que el juego tenga dificultad y el gladiador no pueda completar el laberinto fácilmente. 
+> * Como usuario quiero recuperar mi imagen aún si la perdiera para ver en funcionamiento el sistema de seguridad.
 
 ### Historia de Usuario 4
 
 ***
 
-> * Como usuario quiero que el gladiador se mueva en la matriz según una lista de coordenadas para tener control de su ruta
+> * Como usuario quiero tener un sistema de almacenamiento para la información de mis imágenes
 
  ### Historia de Usuario 5 
 
 ***
 
-> * Como usuario quiero 3 torres diferentes para poner varios obstáculos en la matriz
+> * Como usuario quiero gestionar la información mis imágenes para actualizar la información a mi gusto
 
 ### Historia de Usuario 6 
 
@@ -149,19 +149,26 @@
 
 ### Tareas por Historia de Usuario
  * Historia de Usuario 1:
-> 1. Crear una matriz 10x10
-> 2. Imprimir la matriz en pantalla
+> 1. Crear los 4 discos virtuales, para implementar un RAID 5.
+> 2. Crear una función de **write**
+> 3. Crear una función de **read**
+> 4. Crear una función de **seek**
 * Historia de Usuario 2:
-> 1. Crear diferentes ventanas donde estén menú principal, juego, datos y gráfica después de finalizado el juego. 
-> 2. Poder pasar de una a otra ventana por medio de botones o de ciertas acciones (que se haya terminado el juego)
+> 1. Implementar un controlador para el RAID 5
+> 2. Serializar la imagen a bianiario
+> 3. Didivirla en 3 porciones
+> 4. Crear una función para calcular la paridad de un archivo
+> 5. Guardar cada porcion en un disco como jpg y en el disco sobrante guardar la paridad como un txt
 * Historia de Usuario 3:
-> 1. Colocar aleatoriamente 3 torres de cualquier tipo en la matriz de 10x10
+> 1. Identificar si un disco fue eliminado
+> 2. Hacer un XOR que reconstruya la sección de la imagen del disco eliminado
+> 3. Hacer una función que muestre al usuario, solo cuando lo solicite, la imagen que el XOR reconstruyó
 * Historia de Usuario 4:
-> 1. Hacer una función que reciba una lista de coordenadas 
-> 2. Hacer que el gladiador se mueva según las coordenadas que está recibiendo de dicha lista
-> 3. Mostrar gráficamente el movimiento del gladiador
+> 1. Implementar un base de datos noSQL, a través de una matriz 6xN 
+> 2. En la matriz los datos se deben almacenar por filas, cada fila contiene todos los datos de una imagen
+> 3. Los datos a almacenar son: ID, nombre de la imagen, autor, año de creación, tamaño y descripción
 * Historia de Usuario 5:
-> 1. Hacer clase torre
+> 1. Implementar una interfaz gráfica 
 > 2. Hacer clase flechas
 * Historia de Usuario 6:
 > 1. Implementar el algoritmo A*
