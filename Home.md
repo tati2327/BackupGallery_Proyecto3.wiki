@@ -1,11 +1,15 @@
-_Proyecto III – Backup Gallery
+Proyecto III – Backup Gallery
 
-_Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores_
+Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores
 
-_Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019_
+Algoritmos y Estructuras de Datos II (CE 2103). Primer Semestre 2019
+
 ***
-**Estudiantes**: 
-> * Josue Araya Garcia
+![home](https://github.com/tati2327/BackupGallery_Proyecto3/blob/master/Images/Visual-Studio-Sql-Server.png)
+
+***
+**Desarrolladores**: 
+> * Josue Araya Garcia 
 > * Pablo Carmona Ulate
 > * Tatiana Chacón Mora
 > * Fabián Crawford Barquero
