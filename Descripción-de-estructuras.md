@@ -275,6 +275,7 @@ La lista esta definida con un **first** y un **last**, además de que funciona c
 			aux.data = data;
 		}
 		return answer;
-	}```
+	}
+```
 ## Matrix
 Para la Matriz simplemente se uso una lista de listas gracias a hacer las listas con los templates, esto nos permitio generar lo mas parecido a una table que es lo que se busca representar en el IDE, por lo cual almacenabamos la informacion de una manera relativamente comoda y asi de igual manera era sencillo modificar esta metadata. Ademas tambien podemos pasar esta matriz a un JSON para almacenar la base de una manera sencilla ya que solo almacenamos esta matriz y la convertimos luego por medio del algortimo Huffman explicado anteriormente.
