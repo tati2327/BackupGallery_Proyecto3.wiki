@@ -42,3 +42,5 @@ Para el resto de los caracteres tenemos la siguiente asociación:
 * i 010
 * _ 0001
 * g 0000
+
+Ejemplo tomado de apuntes de clase Semana 15
