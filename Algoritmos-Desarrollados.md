@@ -13,7 +13,7 @@ Para este codigo necesitamos una cadena de strings y la cantidad de frecuencias 
 * Se inserta en lista respetando el orden de menor a mayor.
 * Repite.
 
-# Ejemplo:
+### Ejemplo:
 
 Como ejemplo vamos a aplicarlo a la cadena “tres_tristes_tigres”. Hay que tener en cuenta los
 espacios en blanco para codificar la cadena completa.
