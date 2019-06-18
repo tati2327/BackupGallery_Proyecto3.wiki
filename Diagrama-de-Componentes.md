@@ -1,1 +1,1 @@
-![](https://github.com/tati2327/BackupGallery_Proyecto3/blob/master/Images/Diagrama%20Componentes.jpeg)-------------
+![](https://github.com/tati2327/BackupGallery_Proyecto3/blob/master/Images/Diagrama%20Componentes.jpeg)
