@@ -1,5 +1,6 @@
 ## Bubblesort
-Se uso 
+Se uso el bubblesort para acomodar la cadenas de string para ejecutar el algoritmo de Huffman
+El bubblesort se encarga de acomodar una lista paso por paso de modo que recorre la lista tantas veces como necesite solo intercambiando lo elementos si el elemento en la posicion a-1 es mayor que el de la posicion a. De manera que es como una burbuja, este algoritmo corre una y otra vez hasta que ya no hayas cambios en alguna corrida.
 
 ## Huffman
 El codigo de Huffman tiene una funcionalidad parecida con el arbol heap, puede funcionar para las imagenes.
