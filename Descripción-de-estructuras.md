@@ -61,7 +61,6 @@ public class SimpleList <T> {
 ```
 La lista esta definida con un **first** y un **last**, además de que funciona como pila, los elementos se añaden siempre al final de la lista.
 ```
-/**
 	public int size()
 	
 	public void deleteall() 
